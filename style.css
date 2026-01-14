@@ -1,40 +1,37 @@
 body {
-  margin: 0;
-  background: #1a1a1a; /* smooth dark background */
-  color: white;
-  font-family: "Comic Sans MS";
-  text-align: center;
+    background: lime;
+    color: red;
+    font-family: Comic Sans MS;
+    text-align: center;
+    animation: flash 3s infinite;
 }
 
-h1 { margin: 10px; }
-
-#mazeContainer {
-  display: flex;
-  justify-content: center;
-  margin: 10px;
+@keyframes flash {
+    0% { background: lime; }
+    50% { background: white; }
+    100% { background: lime; }
 }
 
-#mazeCanvas {
-  background: #2b2b2b; /* lighter dark gray like mockup */
-  border: 3px solid #555;
-  touch-action: none;
-  border-radius: 12px;
+h1 {
+    text-shadow: 4px 4px blue;
 }
 
-#controls {
-  margin-top: 10px;
+#clock {
+    font-size: 60px;
+    margin-top: 30px;
+    text-shadow: 5px 5px pink;
 }
 
 button {
-  font-size: 18px;
-  padding: 10px 20px;
-  border-radius: 8px;
-  margin-top: 10px;
-  background: #333;
-  color: white;
-  border: none;
+    font-size: 25px;
+    padding: 15px;
+    margin: 10px;
+    background: pink;
+    border: 5px dashed blue;
+    cursor: pointer;
 }
 
-button:active {
-  background: #444;
+input[type=range] {
+    width: 300px;
+    transform: rotate(180deg);
 }

@@ -1,23 +1,28 @@
 <!DOCTYPE html>
 <html>
 <head>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gravity Maze Alarm</title>
+<title>WakeUpOrDie Alarm</title>
 <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<h1>🧩 Gravity Maze Alarm</h1>
+<h1>😈 WakeUpOrDie Alarm 😈</h1>
 
-<div id="mazeContainer">
-  <canvas id="mazeCanvas" width="300" height="300"></canvas>
-</div>
+<div id="clock"></div>
 
-<div id="controls">
-  <p>Drag hour/minute balls through the maze!</p>
-  <button id="setAlarm">Hold to Set Alarm</button>
-  <p id="status">Good luck!</p>
-</div>
+<h3>Alarm in: <span id="countdown">5</span> minutes</h3>
+
+<button onclick="stopAlarm()">STOP</button>
+<button onclick="snooze()">SNOOZE</button>
+<button onclick="exitApp()">EXIT</button>
+
+<br><br>
+
+Volume Control (Broken): <br>
+<input type="range" min="0" max="100" value="50" onchange="volumeChange(this.value)">
+
+<audio id="alarmSound" loop></audio>
 
 <script src="script.js"></script>
 </body>
