@@ -1,29 +1,55 @@
-<!DOCTYPE html>
-<html>
+<!-- <!DOCTYPE html>
+<html lang="en">
 <head>
-<title>WakeUpOrDie Alarm</title>
+<meta charset="UTF-8">
+<title>Ultimate Worst Disk Alarm</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron&family=Poppins&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<h1>😈 WakeUpOrDie Alarm 😈</h1>
+<h1>Ultimate  Disk Alarm </h1>
 
-<div id="clock"></div>
+<div id="disk-container">
+    <div id="time-marker">▼</div>
+    <canvas id="disk" width="400" height="400"></canvas>
+</div>
 
-<h3>Alarm in: <span id="countdown">5</span> minutes</h3>
+<p id="status">No alarm set</p>
 
+<div class="controls">
 <button onclick="stopAlarm()">STOP</button>
 <button onclick="snooze()">SNOOZE</button>
 <button onclick="exitApp()">EXIT</button>
+</div>
 
-<br><br>
-
-Volume Control (Broken): <br>
-<input type="range" min="0" max="100" value="50" onchange="volumeChange(this.value)">
-
+<input type="range" id="volumeSlider" min="0" max="100" value="10">
 <audio id="alarmSound" loop></audio>
 
 <script src="script.js"></script>
 </body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Worst Alarm Clock UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Set Alarm (If You Can!)</h2>
+        <div class="clock" id="clock">
+            <div class="dot"></div>
+            <div class="hand hour" id="hourHand"></div>
+            <div class="hand minute" id="minuteHand"></div>
+        </div>
+        <p id="timeDisplay">Time: 12:00</p>
+        <button id="setBtn">SET ALARM</button>
+    </div>
+    <script src="script.js"></script>
+</body>
 </html>
+
